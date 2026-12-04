@@ -1,5 +1,5 @@
 # Maintainer: stelzo <stelzo@steado.de>
-# Template file — CI replaces 0.6.1 and 0632b26d08c259f1b88e3065a9c3051bd4215ed41710ae4b55129e3f46603fcd
+# Template file — CI replaces 0.7.0 and 4672f55eae665d8c7b39f9d24c228b452da18abfa3c4d7b4372011eda3a550d7
 # before publishing to the tap.
 class Marina < Formula
   desc "A dataset manager for robotics to organize, share, and discover datasets and metadata across storage backends."
@@ -10,7 +10,7 @@ class Marina < Formula
   on_macos do
     on_arm do
       url "https://ppa.steado.tech/bin/marina-#{version}-macos-arm64.tar.gz"
-      sha256 "0632b26d08c259f1b88e3065a9c3051bd4215ed41710ae4b55129e3f46603fcd"
+      sha256 "4672f55eae665d8c7b39f9d24c228b452da18abfa3c4d7b4372011eda3a550d7"
     end
   end
 
