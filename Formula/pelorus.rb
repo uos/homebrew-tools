@@ -1,10 +1,10 @@
 # Maintainer: stelzo <stelzo@steado.de>
-# Template file — CI replaces 0.2.0, 9abcd1f2f7f0c7a4fa35d4d13cdf9b3e41bb286bfec65e521379baa777ba84d6,
+# Template file — CI replaces 0.3.0, 60c8ed471b0ab20c90daf5cc95755fda0f0c1c0a6b0646514e00a035101caced,
 # before publishing to the tap.
 class Pelorus < Formula
   desc "Resource-Aware Lidar-Inertial Odometry"
   homepage "https://pelorus.steado.tech"
-  version "0.2.0"
+  version "0.3.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on "minot"
@@ -14,7 +14,7 @@ class Pelorus < Formula
   on_macos do
     on_arm do
       url "https://ppa.steado.tech/bin/pelorus-#{version}-macos-arm64.tar.gz"
-      sha256 "9abcd1f2f7f0c7a4fa35d4d13cdf9b3e41bb286bfec65e521379baa777ba84d6"
+      sha256 "60c8ed471b0ab20c90daf5cc95755fda0f0c1c0a6b0646514e00a035101caced"
     end
   end
 
